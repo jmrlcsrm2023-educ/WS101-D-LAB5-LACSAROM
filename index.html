@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>TODO APP</title>
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="todo-container">
+            <div class="user-container">
+                <h2 id="username">darshan</h2>
+            </div>
+            <form id="todo-form">
+                <label>Task:</label>
+                <input type="text" name="description" id="taskDesc" placeholder="Enter a task...">
+                <label>Target date:</label>
+                <input type="date" name="targetDate" id="targetDate"
+                placeholder="Enter your target date..">
+
+                <input type="submit" value="Add">
+            </form>
+        </div>
+
+        <div class="todo-list-container">
+            <div class="todo-list-header">
+                <h4>TASK LIST:</h4>
+                <strong>Count: <span id="count">0</span></strong>
+            </div>
+            <div class="list-container">
+                <ul id="taskList" class="taskList"></ul>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>

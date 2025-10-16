@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding-top: 20px;
+}
+
+.todo-container {
+    width: 450px;
+    border: 2px solid #ccc;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+/* ------------------------------------ */
+
+.todo-container .user-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    border: 2px solid #ccc;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.user-container h2 {
+    color: blue;
+}
+
+/* ------------------------------------ */
+.todo-container form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+form input {
+    width: 100%;
+    font-size: 1rem;
+    padding: 5px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+form input[value="Add"] {
+    width: 100%;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #fff;
+    background-color: blue;
+    border: none;
+    padding: 10px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+/* ------------------------------------ */
+
+.todo-list-container {
+    width: 450px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    border: 2px solid #ccc;
+    border-radius: 12px;
+}
+
+.todo-list-container .todo-list-header {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.list-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.list-container .taskList {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.task-box {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 12px;
+}
+
+.task-box > div {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.task-box > div h2, h4 {
+    color: blue;
+}
+
+.task-box > div strong > span {
+    color: blue;
+}
+
+.task-box > div > div {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.task-box > div > div .edit-button {
+    width: 100%;
+    font-size: .9rem;
+    font-weight: bold;
+    color: #fff;
+    padding: 10px;
+    background-color: #07AA6D;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.task-box > div > div .edit-button:hover {
+    background-color: #04613f;
+}
+
+.task-box > div > div .delete-button {
+    width: 100%;
+    font-size: .9rem;
+    font-weight: bold;
+    color: #fff;
+    padding: 10px;
+    background-color: red;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.task-box > div > div .delete-button:hover {
+    background-color: darkred;
+}
